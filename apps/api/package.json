@@ -1,0 +1,13 @@
+{
+  "name": "api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts"
+  },
+  "dependencies": {
+    "@chat/server": "*",
+    "express": "^5.1.0",
+    "pg": "^8.13.0"
+  }
+}
